@@ -1,0 +1,117 @@
+.techStack {
+  padding: 5rem 2rem;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  color: var(--matrix-green);
+  margin: 0 0 2.5rem 0;
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.5);
+}
+
+.prefix {
+  color: var(--text-secondary);
+  margin-right: 0.5rem;
+}
+
+.panels {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.panel {
+  background-color: var(--bg-card);
+  border: 1px solid var(--matrix-terminal);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.panel:hover {
+  border-color: var(--matrix-green);
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.15);
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--matrix-terminal);
+}
+
+.panelIcon {
+  color: var(--matrix-green);
+  font-size: 1.25rem;
+}
+
+.panelTitle {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--matrix-green);
+  margin: 0;
+  letter-spacing: 0.1em;
+}
+
+.panelBody {
+  padding: 1.5rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--matrix-terminal);
+  padding: 0.5rem 0.875rem;
+  border-radius: 4px;
+  cursor: default;
+  transition: all 0.2s ease-out;
+}
+
+.tag:hover,
+.tag:focus {
+  color: var(--matrix-green);
+  border-color: var(--matrix-green);
+  box-shadow: 0 0 10px rgba(0, 255, 65, 0.3);
+  transform: scale(1.05);
+}
+
+.tag:focus {
+  outline: 2px solid var(--matrix-green);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .techStack {
+    padding: 4rem 1rem;
+  }
+
+  .panels {
+    grid-template-columns: 1fr;
+  }
+
+  .panelHeader {
+    padding: 0.875rem 1rem;
+  }
+
+  .panelBody {
+    padding: 1rem;
+  }
+}
